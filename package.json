@@ -1,0 +1,24 @@
+{
+  "name": "my-lowpoly-planet",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yuanyue490/my-lowpoly-planet.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yuanyue490/my-lowpoly-planet/issues"
+  },
+  "homepage": "https://github.com/yuanyue490/my-lowpoly-planet#readme",
+  "description": "",
+  "dependencies": {
+    "vite": "^7.1.2"
+  }
+}
